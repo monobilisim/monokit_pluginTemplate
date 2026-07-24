@@ -1,4 +1,4 @@
-// Skeleton plugin — duplicate this directory as the starting point for a new
+// Template plugin — duplicate this directory as the starting point for a new
 // monokit2 plugin (see PLUGIN-DEVELOPMENT.md). Rename the module in go.mod and
 // the values below, then implement your checks in main() and extra files.
 //
@@ -15,7 +15,7 @@ import (
 var version string
 
 // Plugin name — used to scope Zulip alarms / Redmine issues to this plugin.
-var pluginName string = "skeletonTemplate"
+var pluginName string = "pluginTemplate"
 
 // Alarm states passed to lib.SendZulipAlarm / Redmine helpers.
 var up string = "up"
@@ -23,7 +23,7 @@ var down string = "down"
 
 // Config files this plugin needs from /etc/mono (in addition to the shared
 // global.yml, which lib.InitConfig always loads). Leave empty if you only need
-// global.yml; otherwise add your own (e.g. "skeleton.yml") and wire it into
+// global.yml; otherwise add your own (e.g. "plugin.yml") and wire it into
 // lib's InitConfig switch and config types.
 var configFiles []string = []string{}
 

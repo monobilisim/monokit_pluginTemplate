@@ -1,4 +1,4 @@
-module github.com/monobilisim/monokit_skeleton
+module github.com/monobilisim/monokit_pluginTemplate
 
 go 1.25.5
 
